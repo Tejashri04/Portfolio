@@ -80,9 +80,6 @@ www.tejashrimtisage.in/
 ## 📂 Project Structure
 
 ```text
-## Project Structure
-
-```text
 Portfolio/
 ├── .github/workflows/
 │   ├── ci.yml
