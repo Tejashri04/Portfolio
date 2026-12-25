@@ -59,7 +59,7 @@ GitHub Repository
    (CDN + HTTPS)
         │
         ▼
-www.yashcsonje.in
+www.tejashrimtisage.in/
 ```
 
 ---
@@ -80,17 +80,23 @@ www.yashcsonje.in
 ## 📂 Project Structure
 
 ```text
+## Project Structure
+
+```text
 Portfolio/
-│
-├── assets/
-├── css/
-├── js/
-├── images/
-├── index.html
-└── .github/
-    └── workflows/
-        ├── ci.yml
-        └── deploy.yml
+├── .github/workflows/
+│   ├── ci.yml
+│   └── deploy.yml
+└── Portfolio-main/
+    ├── assets/
+    │   ├── css/
+    │   ├── img/
+    │   ├── js/
+    │   ├── scss/
+    │   └── vendor/
+    ├── index.html
+    ├── README.md
+    └── .gitignore
 ```
 
 ---
