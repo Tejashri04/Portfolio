@@ -89,8 +89,6 @@ Portfolio/
     │   ├── css/
     │   ├── img/
     │   ├── js/
-    │   ├── scss/
-    │   └── vendor/
     ├── index.html
     ├── README.md
     └── .gitignore
